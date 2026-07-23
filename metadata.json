@@ -1,0 +1,6 @@
+{
+  "name": "BuildIntel",
+  "description": "Nigeria's Digital Construction Intelligence Platform connecting Quantity Surveyors, Suppliers, Contractors, and Developers with verified material prices and intelligent services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
